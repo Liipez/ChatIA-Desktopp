@@ -38,7 +38,7 @@ public class RegisterView {
                         "-fx-background-radius: 14; "
         );
 
-        Label appName = new Label("ChatIA");
+        Label appName = new Label("HyvexIA");
         appName.setFont(Font.font("System", FontWeight.BOLD, 23));
         appName.setTextFill(Color.web(WHITE));
 
