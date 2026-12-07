@@ -228,7 +228,7 @@ public class RegisterView {
 
         Scene scene = new Scene(root, 900, 760);
 
-        stage.setTitle("ChatIA - Criar conta");
+        stage.setTitle("HyvexIA - Criar conta");
         stage.setMinWidth(600);
         stage.setMinHeight(700);
         stage.setScene(scene);

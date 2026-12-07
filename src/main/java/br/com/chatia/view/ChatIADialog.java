@@ -172,7 +172,7 @@ public class ChatIADialog {
         Scene scene = new Scene(root);
         scene.setFill(Color.TRANSPARENT);
 
-        dialog.setTitle("ChatIA");
+        dialog.setTitle("HyvexIA");
         dialog.setScene(scene);
         dialog.setResizable(false);
 
@@ -289,7 +289,7 @@ public class ChatIADialog {
         Scene scene = new Scene(root);
         scene.setFill(Color.TRANSPARENT);
 
-        dialog.setTitle("ChatIA");
+        dialog.setTitle("HyvexIA");
         dialog.setScene(scene);
         dialog.setResizable(false);
 
@@ -404,7 +404,7 @@ public class ChatIADialog {
         Scene scene = new Scene(root);
         scene.setFill(Color.TRANSPARENT);
 
-        dialog.setTitle("ChatIA");
+        dialog.setTitle("HyvexIA");
         dialog.setScene(scene);
         dialog.setResizable(false);
 

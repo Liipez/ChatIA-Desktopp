@@ -26,7 +26,7 @@ public class MainApp extends Application {
 
     @Override
     public void start(Stage stage) {
-        System.out.println(">>> Iniciando ChatIA...");
+        System.out.println(">>> Iniciando HyvexIA...");
 
         try {
             URL splashUrl = getClass().getResource("/splash/splash.html");
@@ -51,7 +51,7 @@ public class MainApp extends Application {
 
                             System.out.println(">>> Splash carregada!");
 
-                            stage.setTitle("ChatIA");
+                            stage.setTitle("HyvexIA");
                             stage.setScene(new Scene(webView, 900, 600));
                             stage.setResizable(false);
                             stage.centerOnScreen();
