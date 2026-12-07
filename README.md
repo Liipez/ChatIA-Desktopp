@@ -1,4 +1,4 @@
-# 💬 ChatIA Desktop
+# 💬 HyvexIA Desktop
 
 Aplicativo **desktop** de chat com inteligência artificial, feito em **Java 21 + JavaFX**. Cada usuário tem conta própria, conversas salvas e uma **base de conhecimento** pessoal que a IA consulta para responder com mais contexto.
 

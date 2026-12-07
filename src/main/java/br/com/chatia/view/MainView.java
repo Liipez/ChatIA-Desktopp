@@ -66,8 +66,8 @@ public class MainView {
                 getClass().getResource("/css/dark.css").toExternalForm()
         );
 
-        stage.setTitle("ChatIA Desktop");
-        stage.setTitle("ChatIA Desktop");
+        stage.setTitle("HyvexIA Desktop");
+        stage.setTitle("HyvexIA Desktop");
         stage.setMinWidth(800);
         stage.setMinHeight(550);
         stage.setScene(scene);
@@ -85,7 +85,7 @@ public class MainView {
                         " transparent transparent;"
         );
 
-        Label logo = new Label("✳  ChatIA");
+        Label logo = new Label("✳  HyvexIA");
         logo.setFont(Font.font("Segoe UI", 25));
         logo.setTextFill(Color.web(GREEN));
 
@@ -151,7 +151,7 @@ public class MainView {
         nameLabel.setTextFill(Color.web(WHITE));
         nameLabel.setFont(Font.font("Segoe UI", 13));
 
-        Label accountLabel = new Label("Conta ChatIA");
+        Label accountLabel = new Label("Conta HyvexIA");
         accountLabel.setTextFill(Color.web(GRAY));
         accountLabel.setFont(Font.font("Segoe UI", 11));
 
@@ -198,7 +198,7 @@ public class MainView {
                         BORDER + " transparent;"
         );
 
-        Label headerTitle = new Label("ChatIA");
+        Label headerTitle = new Label("HyvexIA");
         headerTitle.setTextFill(Color.web(WHITE));
         headerTitle.setFont(Font.font("Segoe UI", 18));
 
@@ -370,7 +370,7 @@ public class MainView {
         String conversationId = currentConversation.getId();
 
         addMessage(
-                "ChatIA",
+                "HyvexIA",
                 "Pensando... 🤖",
                 false
         );
@@ -421,7 +421,7 @@ public class MainView {
                         messagesBox.getChildren().size() - 1
                 );
 
-                addMessage("ChatIA", resposta, false);
+                addMessage("HyvexIA", resposta, false);
 
             } catch (Exception e) {
                 System.err.println(
@@ -429,7 +429,7 @@ public class MainView {
                 );
 
                 addMessage(
-                        "ChatIA",
+                        "HyvexIA",
                         resposta + "\n\nNão foi possível salvar a resposta no histórico.",
                         false
                 );
@@ -449,7 +449,7 @@ public class MainView {
             );
 
             addMessage(
-                    "ChatIA",
+                    "HyvexIA",
                     "Desculpe, não consegui gerar uma resposta agora. Tente novamente.",
                     false
             );
@@ -556,7 +556,7 @@ public class MainView {
                     boolean fromUser = "user".equals(message.getRole());
 
                     addMessage(
-                            fromUser ? "Você" : "ChatIA",
+                            fromUser ? "Você" : "HyvexIA",
                             message.getContent(),
                             fromUser
                     );
