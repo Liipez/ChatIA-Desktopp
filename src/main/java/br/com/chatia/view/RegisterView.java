@@ -28,7 +28,7 @@ public class RegisterView {
 
     public void show(Stage stage){
         // LOGO
-        Label logo = new Label("777");
+        Label logo = new Label("✦");
         logo.setFont(Font.font("System",FontWeight.BOLD, 30));
         logo.setTextFill(Color.web(BACKGROUND));
         logo.setAlignment(Pos.CENTER);
